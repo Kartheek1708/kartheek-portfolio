@@ -6,7 +6,7 @@ import NeuralBackground from "./NeuralBackground";
 /* ====== MEE DETAILS: ikkada matrame marchandi ====== */
 const NAME_1 = "Pallerla";
 const NAME_2 = "Kartheekreddy";
-const ROLES = ["Full stack developer", "GenAI developer", "LLM app builder", "MERN stack learner"];
+const ROLES = ["GenAI developer", "MERN stack learner"];
 const LINKS = {
     github: "https://github.com/Kartheek1708",      // <- mee GitHub link pettandi
     linkedin: "https://www.linkedin.com/in/kartheekreddypallerla/?isSelfProfile=true", // <- mee LinkedIn link pettandi
