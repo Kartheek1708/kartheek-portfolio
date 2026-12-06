@@ -70,32 +70,40 @@ const PROJECTS = [
         id: "03",
         icon: "🤖",
         title: "ProctorIQ RAG Chatbot",
-        badge: "Hybrid RAG System",
+        badge: "Deployed Hybrid RAG System",
         summary:
-            "An AI-powered exam support chatbot that helps students resolve online examination technical issues using a knowledge base with source-grounded answers.",
+            "An AI-powered exam support chatbot that helps students resolve online examination technical issues using a knowledge base with source-grounded answers and citations.",
+
         tags: [
             "Python",
             "LangChain",
             "FAISS",
             "BM25",
-            "HuggingFace",
+            "FastEmbed",
             "Groq",
             "FastAPI",
-            "React"
+            "React",
+            "Vercel",
+            "Render"
         ],
+
         features: [
-            "Built a RAG pipeline using exam support documentation",
-            "Implemented document chunking and embeddings using all-MiniLM-L6-v2",
-            "Combined FAISS semantic search and BM25 keyword search using Reciprocal Rank Fusion",
-            "Integrated Groq LLM for contextual answer generation",
-            "Provided source citations to support chatbot responses",
-            "Developed a React frontend connected to a FastAPI backend"
+            "Built a RAG pipeline using online examination support documentation",
+            "Implemented document chunking and embeddings using FastEmbed with BAAI/bge-small-en-v1.5",
+            "Combined FAISS semantic search and BM25 keyword search using Reciprocal Rank Fusion (RRF)",
+            "Integrated Groq LLM for context-grounded answer generation",
+            "Implemented source citations and guardrails against exam-related misuse",
+            "Developed a React frontend connected to a FastAPI backend",
+            "Deployed the frontend on Vercel and backend on Render"
         ],
+
         how: [],
         learned: [],
+
         github: "https://github.com/Kartheek1708/ProctorIQ-RAG-Chatbot",
-        live: "",
-        liveNote: "Local deployment",
+        live: "https://proctor-iq-rag-chatbot.vercel.app/",
+        liveNote: "Frontend: Vercel | Backend: Render",
+
         image: "",
         hue: ["#00a3a3", "#7c9cff"],
     },
