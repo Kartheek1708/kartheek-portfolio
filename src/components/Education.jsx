@@ -18,6 +18,9 @@ const NXTWAVE_SKILLS = [
       { title: "Course peru", date: "Nov 2026", image: "/certificates/react-course.webp", verify: "link (ledu ante \"\")" },
    Anthe. Migatha automatic. */
 const NXTWAVE_CERTS = [
+    {title: "Gen AI Certification Program", tag: "Certificate", date: "Dec 2026", image: "/certificates/featureskillprime_genai.png", verify: ""},
+    {title: "Full Stack Web Development Hybrid Training Program", tag: "Certificate", date: "Dec 2026", image: "certificates/featureskillprime_fullstack.png", verify: ""},
+    {title: "Course on Python", tag: "Certificate", date: "Dec 2026", image: "/certificates/featureskillprime_python.png", verify: ""},
     { title: "Build Your Own AI Vision Chatbot Workshop", tag: "Project completion", date: "Oct 2026", image: "/certificates/ai-vision-chatbot.webp", verify: "" },
     { title: "Responsive Web Design Using Flexbox", tag: "Flexbox", date: "Aug 2026", image: "/certificates/flexbox.webp", verify: "https://certificates.ccbp.in/academy/responsive-web-design-using-flexbox?id=YYCOCSREES" },
     { title: "JavaScript Essentials", tag: "JavaScript", date: "Aug 2026", image: "/certificates/javascript-essentials.webp", verify: "https://certificates.ccbp.in/academy/javascript-essentials?id=SWDJDHMWDT" },
