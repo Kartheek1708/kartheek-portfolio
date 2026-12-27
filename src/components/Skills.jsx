@@ -25,11 +25,11 @@ const GROUPS = [
         skills: [
             { name: "Python" },
             { name: "DSA with Python", learning: true },
-            { name: "FastAPI", learning: true },
+            { name: "FastAPI"},
             { name: "Node.js", learning: true },
             { name: "Express.js", learning: true },
-            { name: "SQL" },
-            { name: "MongoDB", learning: true },
+            { name: "SQL", learning: true },
+            { name: "MongoDB" },
         ],
     },
     {
